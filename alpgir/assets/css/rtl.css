@@ -1,0 +1,175 @@
+/*
+=====================================================
+    استایل‌های مخصوص راست‌چین (RTL)
+    نسخه: 1.0
+=====================================================
+*/
+
+body {
+    direction: rtl;
+    text-align: right;
+}
+
+/* header */
+.logo i {
+    margin-left: 10px;
+    margin-right: 0;
+}
+
+.nav ul {
+    padding-right: 0;
+}
+
+.header-icons {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.cart-count {
+    left: -8px;
+    right: auto;
+}
+
+/* dropdown */
+.dropdown-content {
+    left: 0;
+    right: auto;
+}
+
+.dropdown-content::before {
+    left: 20px;
+    right: auto;
+}
+
+/* breadcrumb */
+.breadcrumb li:not(:last-child):after {
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+/* slideshow */
+.slide-content {
+    right: 10%;
+    left: auto;
+}
+
+.slideshow-dots {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+}
+
+/* section titles */
+.section-title:after {
+    right: 0;
+    left: auto;
+}
+
+.section-title.text-center:after {
+    right: 50%;
+    left: auto;
+    transform: translateX(50%);
+}
+
+/* products */
+.product-badge {
+    right: 10px;
+    left: auto;
+}
+
+.product-price .old-price {
+    margin-left: 0.5rem;
+    margin-right: 0;
+}
+
+/* read more */
+.read-more i {
+    transform: rotate(180deg);
+}
+
+.read-more:hover i {
+    transform: translateX(-5px) rotate(180deg);
+}
+
+/* footer */
+.footer-col h4::after {
+    right: 0;
+    left: auto;
+}
+
+.footer-col ul a:hover {
+    padding-right: 5px;
+    padding-left: 0;
+}
+
+/* forms */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    text-align: right;
+}
+
+/* admin sidebar */
+.sidebar-menu a i {
+    margin-left: 1rem;
+    margin-right: 0;
+}
+
+.sidebar-menu a .badge {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* tables */
+th,
+td {
+    text-align: right;
+}
+
+/* pagination */
+.pagination a i {
+    transform: rotate(180deg);
+}
+
+/* notifications */
+.notification {
+    left: 20px;
+    right: auto;
+}
+
+/* modal */
+.modal-close {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+/* fixes for common icons that need rotation */
+.fa-arrow-left,
+.fa-arrow-right,
+.fa-chevron-left,
+.fa-chevron-right,
+.fa-angle-left,
+.fa-angle-right {
+    transform: rotate(180deg);
+}
+
+/* social icons - no rotation needed */
+.fa-instagram,
+.fa-telegram,
+.fa-whatsapp,
+.fa-youtube,
+.fa-facebook,
+.fa-twitter {
+    transform: none;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+    .nav.active {
+        text-align: right;
+    }
+    
+    .nav a {
+        text-align: right;
+    }
+}
